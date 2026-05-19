@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Sáenz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --bg: #f5f2ee;
+            --card: #ffffff;
+            --accent: #2d5016;
+            --accent2: #7a9e3b;
+            --text: #1a1a1a;
+            --muted: #6b6b6b;
+            --border: #ddd8d0;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 60px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 680px;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+            animation: fadeUp 0.7s ease both;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ── Header card ── */
+        .card-header {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 40px 36px;
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .foto-pequena {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent2);
+            flex-shrink: 0;
+            background: var(--border); /* placeholder while image loads */
+        }
+
+        .header-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            line-height: 1.2;
+            color: var(--text);
+        }
+
+        .header-text h2 {
+            margin-top: 6px;
+            font-size: 0.95rem;
+            font-weight: 400;
+            color: var(--accent);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        /* ── Section card ── */
+        .card-section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 36px;
+        }
+
+        .card-section h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--accent2);
+            display: inline-block;
+        }
+
+        .card-section p {
+            font-size: 0.97rem;
+            line-height: 1.75;
+            color: var(--muted);
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 500px) {
+            .card-header { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Perfil -->
+        <div class="card-header">
+            <img src="Felipe Sáenz.jpeg" alt="Cristian Felipe Sáenz Hoyos" class="foto-pequena">
+            <div class="header-text">
+                <h1>Cristian Felipe Sáenz Hoyos</h1>
+                <h2>Estudiante · Ingeniería Catastral</h2>
+            </div>
+        </div>
+
+        <!-- Programación -->
+        <div class="card-section">
+            <h1>¿Qué sé de programación?</h1>
+            <p>La programación funciona para resolver un problema utilizando instrucciones que una computadora puede ejecutar paso a paso.</p>
+        </div>
+
+    </div>
+</body>
+</html>
